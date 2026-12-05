@@ -597,9 +597,9 @@
     },
     {
       "article": "mo-tai-khoan/mo-tai-khoan-tpbank-online",
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-11-28",
       "nextReviewAt": "2026-12-22",
-      "scope": "Rà phần phí của bài và sản phẩm bank-accounts/tpbank-account: miễn phí mở tài khoản thứ nhất, mức quản lý tài khoản VND, SMS Banking, đăng ký và sử dụng eBank và phí phương thức OTP SMS. Đối chiếu các bước mở tài khoản theo hướng dẫn chính thức để đặt liên kết xử lý lỗi. Không kiểm chứng lại toàn bài hoặc sửa dữ liệu sản phẩm.",
+      "scope": "Rà trước lượt nội dung: đối chiếu phí mở tài khoản thứ nhất, phí quản lý VND thông thường và sau sáu tháng không hoạt động trong biểu phí tài khoản. Trang eBank vẫn liên kết biểu phí 28/06/2026; đối chiếu phí đăng ký, sử dụng và phương thức xác thực OTP SMS. Danh mục quy định vẫn liệt kê điều khoản tài khoản cá nhân 562/2026/QĐ-TPB.RB và hướng dẫn mở tài khoản. Phần SMS Banking và luồng xử lý lỗi đã được rà ngày 22/11/2026. Giữ ngày kiểm chứng toàn bài và dữ liệu sản phẩm.",
       "sources": [
         {
           "url": "https://tpb.vn/wps/wcm/connect/e6861a17-64de-4659-8711-42eac28d11e8/H%C6%AF%E1%BB%9ANG%2BD%E1%BA%AAN%2BM%E1%BB%9E%2BV%C3%80%2BS%E1%BB%AC%2BD%E1%BB%A4NG%2BT%C3%80I%2BKHO%E1%BA%A2N%2BTHANH%2BTO%C3%81N%2BT%E1%BA%A0I%2BTPBANK.pdf?CVID=pHD5qSX&MOD=AJPERES&useDefaultDesc=0&useDefaultText=0",
@@ -615,14 +615,24 @@
           "url": "https://tpb.vn/wps/wcm/connect/1037eae5-b320-4b90-94a0-a203982e9a9d/260326_Phu_luc_01_Bieu_phi_TKTT_va_TKiem_.pdf?CVID=pXTTtTt&MOD=AJPERES",
           "status": "current",
           "effectiveFrom": "2026-06-28"
+        },
+        {
+          "url": "https://tpb.vn/quy-dinh-su-dung",
+          "status": "current",
+          "version": "Danh mục điều khoản tài khoản cá nhân 562/2026/QĐ-TPB.RB hiệu lực 08/09/2026 và hướng dẫn mở tài khoản"
+        },
+        {
+          "url": "https://tpb.vn/ngan-hang-dien-tu-ebank",
+          "status": "current",
+          "version": "Mục Biểu phí đang liên kết đến Phụ lục 06"
         }
       ]
     },
     {
       "article": "the-tin-dung/mo-the-tin-dung-tpbank-online",
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-11-28",
       "nextReviewAt": "2026-12-22",
-      "scope": "Rà trước lượt nội dung: danh mục thẻ vẫn trỏ đến biểu phí quốc tế đang dẫn trong bài và dữ liệu credit-cards/tpbank-credit-card. Đối chiếu ngày hiệu lực và các mức lãi đang nêu cho Visa Classic/Gold và JCB CashBack. Không rà toàn bài hoặc thay đổi sản phẩm, ưu đãi hay ngày kiểm chứng toàn bài.",
+      "scope": "Rà danh mục đang liên kết, mục phí phát hành, phí quản lý và lãi Visa Classic/Gold và JCB CashBack trong bài và dữ liệu credit-cards/tpbank-credit-card. Đối chiếu luồng thẻ được giới thiệu trên trang eBank và phiên bản điều khoản thẻ tín dụng quốc tế dành cho khách hàng cá nhân. Bổ sung liên kết nội bộ đến bài so sánh. Giữ dữ liệu sản phẩm, nội dung tài chính và ngày kiểm chứng toàn bài.",
       "sources": [
         {
           "url": "https://tpb.vn/khach-hang-ca-nhan/the-tin-dung",
@@ -633,6 +643,23 @@
           "status": "current",
           "effectiveFrom": "2026-04-24",
           "version": "Tệp 20261022 được danh mục thẻ tín dụng liên kết"
+        },
+        {
+          "url": "https://tpb.vn/ngan-hang-dien-tu-ebank",
+          "status": "current",
+          "version": "Giới thiệu luồng mở thẻ trên App và hạn mức quảng bá của luồng đó"
+        },
+        {
+          "url": "https://tpb.vn/wps/wcm/connect/cf302884-f3fd-4887-bc25-e563a1f73c9b/Dieu_kien_dieu_khoan_phat_hanh_su_dung_the_TD.pdf?MOD=AJPERES",
+          "status": "current",
+          "effectiveFrom": "2026-07-20",
+          "version": "BM02.SP31/CN/TD v9.1, tệp đang liên kết từ Quy định sử dụng"
+        },
+        {
+          "url": "https://tpb.vn/wps/wcm/connect/84675ad1-957b-458c-abc8-1ee77f17256e/1.5_Phu_luc_05_The_le_hoan_tien_Visa+Platinum_%C4%90%C4%83ng+web_2026.pdf?MOD=AJPERES&CVID=p..a-77",
+          "status": "current",
+          "effectiveFrom": "2026-05-01",
+          "version": "Thể lệ hoàn tiền Visa Platinum 2026, mục 2, 3 và 5(l). Chỉ rà hàng Visa Platinum trong bảng chọn thẻ ngày 05/12/2026"
         }
       ]
     },
@@ -723,6 +750,70 @@
           "url": "https://tpb.vn/lien-he-thong-tin",
           "status": "current",
           "version": "Thông tin liên hệ hỗ trợ TPBank"
+        }
+      ]
+    },
+    {
+      "article": "the-tin-dung/so-sanh-the-tin-dung-tpbank",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2026-12-20",
+      "scope": "Đối chiếu Visa Classic, EVO Visa, Mastercard Fest, Visa Platinum và Visa Signature theo danh mục và nguồn từng thẻ. Rà biểu phí quốc tế mục 1–3, gồm mức phí quản lý thẻ chính và phí phát hành theo chất liệu Signature. Chênh lệch phí là phép trừ mức niêm yết trước miễn hoặc hoàn phí. Rà cơ chế hoàn EVO theo kỳ sao kê, nhóm chi TPBank giới thiệu cho Fest, thể lệ hoàn tiền Visa Platinum (thương hiệu, tỷ lệ, trần tháng, loại trừ trả góp), thể lệ và thời hạn phòng chờ năm 2026, cùng yêu cầu kiểm tra đề nghị, chi phí và nghĩa vụ thanh toán. Không công bố tỷ lệ hoàn tối đa hoặc ngưỡng hoàn phí dễ nhầm giữa các chính sách.",
+      "sources": [
+        {
+          "url": "https://tpb.vn/khach-hang-ca-nhan/the-tin-dung",
+          "status": "current",
+          "version": "Danh mục năm dòng được so sánh, phiên bản Vietnam Airlines và mục Biểu phí"
+        },
+        {
+          "url": "https://tpb.vn/wps/wcm/connect/01d9edaf-2b89-43cf-90c6-f04de788e40f/BIEU-PHI-THE-TIN-DUNG-QUOC-TE-TPBANK_20261022.pdf?MOD=AJPERES",
+          "status": "current",
+          "effectiveFrom": "2026-04-24",
+          "version": "Tệp 20261022, mục 1–3 của phần thẻ quốc tế"
+        },
+        {
+          "url": "https://tpb.vn/the-tin-dung-quoc-te-tpbank-visa-chuan",
+          "status": "current",
+          "version": "Trang Classic, dùng để đối chiếu tích điểm. Mức phí lấy từ biểu phí quốc tế."
+        },
+        {
+          "url": "https://tpb.vn/wps/wcm/connect/3306ba61-0d99-400d-9144-cc1472f6b4fa/%5BWeb%5D%2BThe%2B_le_hoan_tien_the_TPBank_EVO%2B%28%C3%A1p%2Bd%E1%BB%A5ng%2Bt%E1%BB%AB%2B21.10.2025%29.pdf?CVID=pEaUM5P&MOD=AJPERES",
+          "status": "current",
+          "effectiveFrom": "2025-10-21",
+          "version": "Thể lệ EVO Visa, mục nội dung và điều kiện hoàn tiền"
+        },
+        {
+          "url": "https://tpb.vn/cn-the-tin-dung-the-tpbank-mastercard-fest",
+          "status": "current",
+          "version": "Đặc điểm và hỏi đáp Mastercard Fest. Chỉ dùng nhóm hoàn tiền, nhóm ưu đãi giải trí và sự khác nhau về phí theo kênh."
+        },
+        {
+          "url": "https://tpb.vn/the-tin-dung-quoc-te-tpbank-visa-platinum",
+          "status": "current",
+          "version": "Đặc điểm Visa Platinum, nhóm thời trang và chăm sóc sức khỏe; phạm vi thương hiệu theo thể lệ PDF"
+        },
+        {
+          "url": "https://tpb.vn/tin-tuc/cam-nang/the-tpbank-visa-signature-quyen-loi-hoan-tien-bieu-phi",
+          "status": "current",
+          "version": "Các nhóm quyền lợi Visa Signature"
+        },
+        {
+          "url": "https://tpb.vn/khuyen-mai/the-tin-dung/chuong-trinh-mien-phi-su-dung-phong-cho-danh-cho-the-tin-dung-tpbank-2026",
+          "status": "current",
+          "effectiveFrom": "2026-01-01",
+          "validThrough": "2026-12-31",
+          "version": "Chương trình phòng chờ TPBank 2026 hoặc đến khi hết ngân sách, đối tượng và phạm vi Việt Nam/quốc tế"
+        },
+        {
+          "url": "https://tpb.vn/wps/wcm/connect/cf302884-f3fd-4887-bc25-e563a1f73c9b/Dieu_kien_dieu_khoan_phat_hanh_su_dung_the_TD.pdf?MOD=AJPERES",
+          "status": "current",
+          "effectiveFrom": "2026-07-20",
+          "version": "BM02.SP31/CN/TD v9.1, phí, lãi và thanh toán sao kê"
+        },
+        {
+          "url": "https://tpb.vn/wps/wcm/connect/84675ad1-957b-458c-abc8-1ee77f17256e/1.5_Phu_luc_05_The_le_hoan_tien_Visa+Platinum_%C4%90%C4%83ng+web_2026.pdf?MOD=AJPERES&CVID=p..a-77",
+          "status": "current",
+          "effectiveFrom": "2026-05-01",
+          "version": "Thể lệ hoàn tiền Visa Platinum 2026, mục 2, 3 và 5(l)"
         }
       ]
     }
