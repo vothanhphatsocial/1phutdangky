@@ -3,7 +3,7 @@
   "provider": "Ngân hàng TMCP Quân đội (MB)",
   "category": "bank-account",
   "summary": "Tài khoản thanh toán cá nhân sử dụng cùng App MBBank để quản lý tiền và thực hiện các giao dịch thanh toán theo điều kiện của MB.",
-  "officialUrl": "https://www.mbbank.com.vn/26/273/274/Chi-tiet/app-mbbank-2019-11-3-10-19-42",
+  "officialUrl": "https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/thanh-toan/tai-khoan/tai-khoan-thong-thuong",
   "offers": [
     {
       "id": "mb-bank-account-direct-referral",
@@ -20,8 +20,8 @@
   "ctaLabel": "Xem tài khoản MB Bank",
   "sources": [
     {
-      "title": "App MBBank",
-      "url": "https://www.mbbank.com.vn/26/273/274/Chi-tiet/app-mbbank-2019-11-3-10-19-42",
+      "title": "Tài khoản online App MBBank",
+      "url": "https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/thanh-toan/tai-khoan/tai-khoan-thong-thuong",
       "publisher": "Ngân hàng TMCP Quân đội (MB)"
     },
     {
@@ -30,8 +30,8 @@
       "publisher": "Ngân hàng TMCP Quân đội (MB)"
     },
     {
-      "title": "Điều kiện, điều khoản giao dịch tài khoản thanh toán",
-      "url": "https://www.mbbank.com.vn/26/99/1197/Chi-tiet/dieu-kien-dieu-khoan-giao-dich-tai-khoan-thanh-toan-2017-10-18-10-39-34",
+      "title": "Danh mục điều khoản và điều kiện dành cho khách hàng cá nhân",
+      "url": "https://www.mbbank.com.vn/ho-tro/bieu-phi-va-bieu-mau-khcn?tab=dieu-khoan-dieu-kien",
       "publisher": "Ngân hàng TMCP Quân đội (MB)"
     },
     {
